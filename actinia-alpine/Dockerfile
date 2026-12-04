@@ -1,6 +1,6 @@
 ARG ALPINE_DEPENDENCIES_TAG=alpine-dependencies-2026-11-27
 
-FROM alpine:3.24 AS version
+FROM alpine:3.25 AS version
 RUN apk add git
 
 COPY .git /src/actinia-docker/.git
