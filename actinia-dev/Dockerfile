@@ -1,4 +1,4 @@
-FROM mundialis/actinia:2.17.6
+FROM mundialis/actinia:2.18.0
 # FROM mundialis/actinia:latest
 
 # # Keeps Python from generating .pyc files in the container
