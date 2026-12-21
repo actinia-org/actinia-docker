@@ -139,7 +139,7 @@ RUN pip3 install --upgrade $ADDITIONAL_PYTHON_PACKAGES
 #     import _zstd
 # ModuleNotFoundError: No module named '_zstd'
 RUN apk add --no-cache \
-    --repository=https://dl-cdn.alpinelinux.org/alpine/edge/main \
+    --repository=https://dl-cdn.alpinelinux.org/alpine/v3.24/main \
     python3-zstd
 
 # Install actinia dependencies
