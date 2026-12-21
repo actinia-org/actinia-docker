@@ -1,4 +1,4 @@
-ARG ALPINE_DEPENDENCIES_TAG=alpine-dependencies-2026-11-27
+ARG ALPINE_DEPENDENCIES_TAG=alpine-dependencies-2026-12-21
 
 FROM alpine:3.24 AS version
 RUN apk add git
@@ -48,10 +48,10 @@ COPY --from=grass /usr/local/grass/etc/colors/ /etc/colors/
 
 RUN pip3 install --upgrade pip six grass-session --ignore-installed six
 # RUN ln -s /usr/local/grass `grass --config path`
-RUN ln -s /usr/local/grass /usr/local/grass86
+RUN ln -s /usr/local/grass /usr/local/grass87
 
 RUN gdal-config --version && \
-    ldd /usr/local/grass86/bin/g.proj | grep libgdal && \
+    ldd /usr/local/grass87/bin/g.proj | grep libgdal && \
     grass --tmp-project EPSG:4326 --exec g.version -rge && \
     pdal --version && \
     python3 --version
