@@ -1,4 +1,4 @@
-FROM mundialis/actinia:2.17.6
+FROM mundialis/actinia:2.18.0
 
 COPY actinia.cfg /etc/default/actinia
 COPY start.sh /src/start.sh
